@@ -1,0 +1,21 @@
+{
+  "prompt": "\nDescribe this image briefly.",
+  "input_ids": [
+    198,
+    74785,
+    419,
+    2168,
+    26753,
+    13
+  ],
+  "kept_input_ids": [
+    74785,
+    419,
+    2168,
+    26753,
+    13
+  ],
+  "num_prompt_logprobs": 5,
+  "logits_source": "lm_head(hidden)",
+  "skip_token_ids": []
+}

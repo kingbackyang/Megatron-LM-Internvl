@@ -1,0 +1,21 @@
+{
+  "prompt": "\nDescribe this image briefly.",
+  "prompt_tokens": [
+    198,
+    74785,
+    419,
+    2168,
+    26753,
+    13
+  ],
+  "kept_prompt_tokens": [
+    74785,
+    419,
+    2168,
+    26753,
+    13
+  ],
+  "generated_text": "",
+  "num_prompt_logprobs": 5,
+  "skip_token_ids": []
+}

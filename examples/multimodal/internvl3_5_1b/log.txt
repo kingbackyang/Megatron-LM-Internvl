@@ -1,0 +1,89 @@
+total keys: 753
+
+first 10 keys:
+   language_model.lm_head.weight
+   language_model.model.embed_tokens.weight
+   language_model.model.layers.0.input_layernorm.weight
+   language_model.model.layers.0.mlp.down_proj.weight
+   language_model.model.layers.0.mlp.gate_proj.weight
+   language_model.model.layers.0.mlp.up_proj.weight
+   language_model.model.layers.0.post_attention_layernorm.weight
+   language_model.model.layers.0.self_attn.k_norm.weight
+   language_model.model.layers.0.self_attn.k_proj.weight
+   language_model.model.layers.0.self_attn.o_proj.weight
+
+Top-level prefixes (2 segments):
+  vision_tower.encoder: 432
+  language_model.model: 310
+  vision_tower.embeddings: 4
+  multi_modal_projector.layer_norm: 2
+  multi_modal_projector.linear_1: 2
+  multi_modal_projector.linear_2: 2
+  language_model.lm_head: 1
+
+Vision-related sample keys:
+   multi_modal_projector.layer_norm.bias
+   multi_modal_projector.layer_norm.weight
+   multi_modal_projector.linear_1.bias
+   multi_modal_projector.linear_1.weight
+   multi_modal_projector.linear_2.bias
+   multi_modal_projector.linear_2.weight
+   vision_tower.embeddings.cls_token
+   vision_tower.embeddings.patch_embeddings.projection.bias
+   vision_tower.embeddings.patch_embeddings.projection.weight
+   vision_tower.embeddings.position_embeddings
+   vision_tower.encoder.layer.0.attention.k_proj.bias
+   vision_tower.encoder.layer.0.attention.k_proj.weight
+   vision_tower.encoder.layer.0.attention.projection_layer.bias
+   vision_tower.encoder.layer.0.attention.projection_layer.weight
+   vision_tower.encoder.layer.0.attention.q_proj.bias
+   vision_tower.encoder.layer.0.attention.q_proj.weight
+   vision_tower.encoder.layer.0.attention.v_proj.bias
+   vision_tower.encoder.layer.0.attention.v_proj.weight
+   vision_tower.encoder.layer.0.lambda_1
+   vision_tower.encoder.layer.0.lambda_2
+   vision_tower.encoder.layer.0.layernorm_after.bias
+   vision_tower.encoder.layer.0.layernorm_after.weight
+   vision_tower.encoder.layer.0.layernorm_before.bias
+   vision_tower.encoder.layer.0.layernorm_before.weight
+   vision_tower.encoder.layer.0.mlp.fc1.bias
+   vision_tower.encoder.layer.0.mlp.fc1.weight
+   vision_tower.encoder.layer.0.mlp.fc2.bias
+   vision_tower.encoder.layer.0.mlp.fc2.weight
+   vision_tower.encoder.layer.1.attention.k_proj.bias
+   vision_tower.encoder.layer.1.attention.k_proj.weight
+
+LLM-related sample keys:
+   language_model.lm_head.weight
+   language_model.model.embed_tokens.weight
+   language_model.model.layers.0.input_layernorm.weight
+   language_model.model.layers.0.mlp.down_proj.weight
+   language_model.model.layers.0.mlp.gate_proj.weight
+   language_model.model.layers.0.mlp.up_proj.weight
+   language_model.model.layers.0.post_attention_layernorm.weight
+   language_model.model.layers.0.self_attn.k_norm.weight
+   language_model.model.layers.0.self_attn.k_proj.weight
+   language_model.model.layers.0.self_attn.o_proj.weight
+   language_model.model.layers.0.self_attn.q_norm.weight
+   language_model.model.layers.0.self_attn.q_proj.weight
+   language_model.model.layers.0.self_attn.v_proj.weight
+   language_model.model.layers.1.input_layernorm.weight
+   language_model.model.layers.1.mlp.down_proj.weight
+   language_model.model.layers.1.mlp.gate_proj.weight
+   language_model.model.layers.1.mlp.up_proj.weight
+   language_model.model.layers.1.post_attention_layernorm.weight
+   language_model.model.layers.1.self_attn.k_norm.weight
+   language_model.model.layers.1.self_attn.k_proj.weight
+   language_model.model.layers.1.self_attn.o_proj.weight
+   language_model.model.layers.1.self_attn.q_norm.weight
+   language_model.model.layers.1.self_attn.q_proj.weight
+   language_model.model.layers.1.self_attn.v_proj.weight
+   language_model.model.layers.10.input_layernorm.weight
+   language_model.model.layers.10.mlp.down_proj.weight
+   language_model.model.layers.10.mlp.gate_proj.weight
+   language_model.model.layers.10.mlp.up_proj.weight
+   language_model.model.layers.10.post_attention_layernorm.weight
+   language_model.model.layers.10.self_attn.k_norm.weight
+
+Bias checks:
+{'q_proj.bias': True, 'k_proj.bias': True, 'v_proj.bias': True, 'o_proj.bias': False}

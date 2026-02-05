@@ -1,0 +1,4 @@
+len: 6
+max_abs_diff: 16.734716
+mse: 67.239250
+cosine_similarity: 0.759013
